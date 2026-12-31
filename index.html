@@ -16,9 +16,9 @@
 <script>/* האתר לא מוצג בתוך דף של אתר אחר, כדי שלא יוכלו להלביש עליו כפתורים מזויפים */
 if (window.top !== window.self) { document.documentElement.style.display = 'none'; try { window.top.location = window.self.location.href; } catch (e) {} throw new Error('framed'); }</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" type="image/png" sizes="32x32" href="icons/city-32.png">
-<link rel="icon" type="image/png" sizes="192x192" href="icons/city-192.png">
-<link rel="apple-touch-icon" sizes="180x180" href="icons/city-180.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/logo-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/logo-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/logo-180.png">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="apple-mobile-web-app-title" content="שו&quot;ב">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -36,6 +36,7 @@ if (window.top !== window.self) { document.documentElement.style.display = 'none
 <section id="wait"><p id="wait-text">טוען את המערכת…</p><button id="wait-go" hidden>ניסיון נוסף</button></section>
 <section id="login" hidden>
   <form id="login-form" novalidate>
+    <img id="login-logo" src="icons/logo-512.png" alt="Yehuda Peretz, שו&quot;ב רשויות" width="200" height="200" style="display:block;margin:0 auto">
     <h1>כניסה למערכת</h1>
     <p class="mute" id="login-lead">הכניסה למורשים בלבד. קוד נשלח למייל בכניסה ממכשיר חדש, או ממכשיר שלא נכנסו ממנו 30 יום.</p>
     <label>כתובת מייל<input id="login-email" type="email" inputmode="email" autocomplete="email" dir="ltr"></label>
